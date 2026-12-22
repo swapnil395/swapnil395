@@ -45,19 +45,28 @@ I enjoy solving problems, learning new technologies, and developing applications
 - VS Code
 - Postman
 
-## 💡 Featured Projects
+## 🚀 Featured Projects
 
 ### 🛡️ PhishGuard AI
-AI-based phishing message detection system designed to identify suspicious messages and assess potential phishing risks.
+AI-powered phishing message detection using Rules-based detection, Groq LLM, Hybrid classification, and DASF approaches.
 
-### 🔎 Student Lost & Found
-A student-focused application for reporting and managing lost and found items within a campus environment.
+**Tech Stack:** JavaScript · Node.js · Express.js · Groq API
+
+🔗 [View Repository](https://github.com/swapnil395/PhishGuard-AI)
 
 ### 🌦️ Weather Forecasting System
-A Python-based weather application using APIs to retrieve weather information.
+An interactive weather application that displays weather information using a weather API.
 
-### 🎮 Riddle Game
-An interactive logic-based web game developed for a university technical fest.
+**Tech Stack:** HTML · CSS · JavaScript
+
+🔗 [View Repository](https://github.com/swapnil395/Weather-Forecasting-System)
+
+### 💻 Web Development Practice
+A collection of web development practice projects and exercises.
+
+**Tech Stack:** HTML
+
+🔗 [View Repository](https://github.com/swapnil395/Web-Development-Practice)
 
 ## 📚 Currently Learning
 

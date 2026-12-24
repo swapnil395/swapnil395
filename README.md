@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="Swapnil%20Adlinge_%20Building%20Tech%20Impact.webp"
+       alt="Swapnil Adlinge - Personal Branding Banner"
+       width="100%">
+</p>
+
 # 👋 Hi, I'm Swapnil Adlinge
 
 ### B.Tech Computer Science Engineering Student | Aspiring Full Stack Developer | AI Enthusiast

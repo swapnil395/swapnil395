@@ -122,5 +122,11 @@ Interested in combining technology, teamwork, and leadership to create meaningfu
 - **LinkedIn:** [Swapnil Adlinge](https://linkedin.com/in/swapnil-adlinge)
 
 ---
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=swapnil395&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swapnil395&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+</p>
 
 ⭐ **Always Learning | Always Building | Always Improving**
